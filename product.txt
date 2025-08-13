@@ -1,0 +1,6 @@
+1,Vitamin C Serum,Garnier,242,1000,France
+2,Skin Cleanser,Cetaphil,293,600,Switzerland
+3,Sunscreen,Aqualogica,301,500,India
+4,Moisturizer,Ketonel,724,200,Nepal
+5,Dettol,Dettol,213,10,America
+6,Vaseline,waslington,157,750,Nepal
